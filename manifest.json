@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.peterszarvas94.keyboard-backlight",
+  "version": "1.0.0",
+  "name": "Keyboard Backlight",
+  "author": "Peter Szarvas",
+  "license": "MIT",
+  "description": "Control a laptop keyboard backlight from the Omarchy bar.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "SettingsWidget.qml" },
+  "barWidget": {
+    "displayName": "Keyboard Backlight",
+    "description": "Adjust laptop keyboard backlight brightness.",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
